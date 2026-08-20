@@ -1,6 +1,8 @@
 # 1
-> The [[world]] is all that is the case.
+> The [[world]] is all that is the [[case]].
 ## 1.1
-> The [[world]] is the totality of [[fact]]s, not of [[thing]]s.
+> The [[world]] is the [[totality]] of [[fact]]s, not of [[thing]]s.
 ### 1.11
-> The [[world]] is determined by the [[fact]]s, and by their being _all_ the facts.
+> The [[world]] is [[determine]]d by the [[fact]]s, and by their being _all_ the [[fact]]s.
+### 1.12
+> For the [[totality]] of [[fact]]s [[determine]]s what is the [[case]], and also whatever is not the [[case]].
