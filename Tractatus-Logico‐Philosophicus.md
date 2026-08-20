@@ -1,5 +1,6 @@
 # 1
 > The [[world]] is all that is the [[case]].
+_you can write notes, questions, and interpretations about the proposition here_
 ## 1.1
 > The [[world]] is the [[totality]] of [[fact]]s, not of [[thing]]s.
 ### 1.11
