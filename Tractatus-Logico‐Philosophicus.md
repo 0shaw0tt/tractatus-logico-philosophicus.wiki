@@ -2,6 +2,7 @@
 > The [[world]] is all that is the [[case]].
 
 _you can write notes, questions, and interpretations about the proposition here_
+
 _to view notes on the words that appear, click 'world'_
 
 ## 1.1
