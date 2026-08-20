@@ -13,3 +13,5 @@ _to view notes on the words that appear, click 'world'_
 
 ### 1.12
 > For the [[totality]] of [[fact]]s [[determine]]s what is the [[case]], and also whatever is not the [[case]].
+
+nam
