@@ -42,4 +42,6 @@ _to view notes on the words that appear, click 'world'_
 
 > (Nothing in the province of [[logic]] can be merely [[possible]]. Logic deals with every [[possibility]] and all possibilities are its [[fact]]s.)
 
-> Just as we are quite unable to imagine spatial [[object]]s
+> Just as we are quite unable to imagine spatial [[object]]s outside [[space]] or temporal [[object]]s outside [[time]], so too there is _no_ [[object]] that we can imagine excluded from the [[possibility]] of combining[[combine]] with others.
+
+> If I can imagine [[object]]s [[combine]]d in states of affairs[[state of affairs]], I cannot imagine them excluded from the [[possibility]] of such [[combination]]s.
