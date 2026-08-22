@@ -1,4 +1,3 @@
 세계.
 
-[1](Tractatus-Logico‐Philosophicus#1)에 의해 모든 일어나는 것[[case]]로 정의됨.
-
+1에 의해 모든 일어나는 것[[case]]로 정의된다. 1.1은 세계가 [[thing]]이 아닌 [[fact]]의 [[totality]]임을 강조하고 있다. 이어서 1.11은 세계가 [[fact]]에 의해 결정된다고 말한다.
