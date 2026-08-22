@@ -22,3 +22,9 @@ _to view notes on the words that appear, click 'world'_
 
 ### 1.21
 > Eash item can be the [[case]] or not the [[case]] while everything else remains the same.
+
+# 2
+> What is the [[case]]--a [[fact]]--is the [[existence]] of [[state of affairs]].
+
+### 2.01
+> A [[state of affairs]](a state of [[thing]]s) is a [[combination]] of [[object]]s([[thing]]s).
