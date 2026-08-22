@@ -10,5 +10,5 @@
 
 [[world]] = totality of [[fact]]s =[[determine]]= what is (and is not) the [[case]]
 
-그럼 [[world]]는 [[fact]]들이 모든 [[fact]]들이라는 점에 의해서 [[determine]]되고, 어떤 것이 [[case]]인지 (또는 [[case]]가 아닌지) [[determine]]한다. 이런 관점에서 [[world]]는 [[fact]]와 [[case]] 사이의 매개자처럼 느껴지기도 한다.
+그럼 [[world]]는 [[fact]]들이 모든 [[fact]]들이라는 점에 의해서 [[determine]]되고, 어떤 것이 [[case]]인지 (또는 [[case]]가 아닌지) [[determine]]한다. 이런 관점에서 [[world]]는 [[fact]]와 [[case]] 사이의 매개처럼 느껴지기도 한다.
 
