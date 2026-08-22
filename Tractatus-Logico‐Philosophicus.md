@@ -14,4 +14,11 @@ _to view notes on the words that appear, click 'world'_
 ### 1.12
 > For the [[totality]] of [[fact]]s [[determine]]s what is the [[case]], and also whatever is not the [[case]].
 
-nam
+### 1.13
+> The [[fact]]s in [[logical space]] are the [[world]].
+
+## 1.2
+> The [[world]] divides into [[fact]]s.
+
+### 1.21
+> Eash item can be the [[case]] or not the [[case]] while everything else remains the same.
