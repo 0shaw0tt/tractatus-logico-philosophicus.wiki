@@ -1,3 +1,13 @@
 세계.
 
-1에 의해 모든 일어나는 것[[case]]로 정의된다. 1.1은 세계가 [[thing]]이 아닌 [[fact]]의 [[totality]]임을 강조하고 있다. 이어서 1.11은 세계가 [[fact]]에 의해 결정된다고 말한다.
+1에 의해 모든 일어나는 것[[case]]로 정의된다. 1.1은 [[world]]가 [[thing]]이 아닌 [[fact]]의 [[totality]]임을 강조하고 있다. 이어서 1.11은 [[world]]가 [[fact]]에 의해 결정된다고 말한다.
+
+[[world]] =is= totality of [[fact]]s
+[[world]] =[[determine]]d-by= the [[fact]]s being all the [[fact]]s
+
+이어서 1.12을 보면,
+
+[[world]] = totality of [[fact]]s =[[determine]]= what is (and is not) the [[case]]
+
+그럼 [[world]]는 [[fact]]들이 모든 [[fact]]들이라는 점에 의해서 [[determine]]되고, 어떤 것이 [[case]]인지 (또는 [[case]]가 아닌지) [[determine]]한다. 이런 관점에서 [[world]]는 [[fact]]와 [[case]] 사이의 매개자처럼 느껴지기도 한다.
+
