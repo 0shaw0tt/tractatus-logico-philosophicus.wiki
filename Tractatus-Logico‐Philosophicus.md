@@ -40,4 +40,4 @@ _to view notes on the words that appear, click 'world'_
 
 > If [[thing]]s can [[occur]] in [[states of affairs]], this [[possibility]] must be in them from the [[beginning]].
 
-> (Nothing in the province of [[logic]] can be merely [[possible]]. [[Logic]] deals with every [[possibility]] and all possibilities are its [[fact]]s.)
+> (Nothing in the province of [[logic]] can be merely [[possible]]. Logic deals with every [[possibility]] and all possibilities are its [[fact]]s.)
