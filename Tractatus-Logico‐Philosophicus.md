@@ -24,7 +24,20 @@ _to view notes on the words that appear, click 'world'_
 > Eash item can be the [[case]] or not the [[case]] while everything else remains the same.
 
 # 2
-> What is the [[case]]--a [[fact]]--is the [[existence]] of [[state of affairs]].
+> What is the [[case]]--a [[fact]]--is the [[exist]]ence of [[state of affairs]].
 
 ### 2.01
 > A [[state of affairs]](a state of [[thing]]s) is a [[combination]] of [[object]]s([[thing]]s).
+
+#### 2.011
+> It is [[essential]] to [[thing]]s that they should be possible [[constituent]]s of [[state of affairs]].
+
+#### 2.012
+> In [[logic]] nothing is [[accident]]al: if a [[thing]] _can_ [[occur]] in a [[state of affairs]], the [[possibility]] of the [[state of affairs]] must be written into the [[thing]] itself.
+
+##### 2.0121
+> It would seem to be a sort of [[accident]], if it turned out that a [[situation]] would [[fit]] a [[thing]] that could already [[exist]] entirely on its own.
+
+> If [[thing]]s can [[occur]] in [[states of affairs]], this [[possibility]] must be in them from the [[beginning]].
+
+> (Nothing in the province of [[logic]] can be merely [[possible]]. [[logic]] deals with every [[possibility]] and all possibilities are its [[fact]]s.)
