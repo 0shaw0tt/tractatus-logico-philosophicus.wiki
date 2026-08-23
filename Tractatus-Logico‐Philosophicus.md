@@ -21,7 +21,9 @@ _to view notes on the words that appear, click 'world'_
 > The [[world]] divides into [[fact]]s.
 
 ### 1.21
-> Eash item can be the [[case]] or not the [[case]] while everything else remains the same.
+> Each item can be the [[case]] or not the [[case]] while everything else remains the same.
+
+옮긴이: 여기서 Each item이 개개의 사실을 나타낸다는 점에서 원자주의적 관점을 드러낸다.
 
 # 2
 > What is the [[case]]--a [[fact]]--is the [[exist]]ence of [[state of affairs]].
