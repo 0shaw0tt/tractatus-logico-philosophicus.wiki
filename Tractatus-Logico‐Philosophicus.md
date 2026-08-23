@@ -47,3 +47,19 @@ _to view notes on the words that appear, click 'world'_
 > Just as we are quite unable to imagine spatial [[object]]s outside [[space]] or temporal [[object]]s outside [[time]], so too there is _no_ [[object]] that we can imagine excluded from the [[possibility]] of combining[[combine]] with others.
 
 > If I can imagine [[object]]s [[combine]]d in states of affairs[[state of affairs]], I cannot imagine them excluded from the [[possibility]] of such [[combination]]s.
+
+##### 2.0122
+
+> [[thing]]s are [[independent]] in so far as they can [[occur]] in all _[[possible]]_ [[situation]]s, but this form of independence is a form of [[connexion]] with states of affairs[[state of affairs]], a form of dependence. (It is impossible for words to appear in two different roles: by themselves, and in propositions.)
+
+##### 2.0123
+
+> If I [[know]] an [[object]] I also [[know]] all its [[possible]] [[occur]]rences in states of affairs[[state of affairs]].
+
+> (Every one of these possibilities[[possibility]] must be part of the nature of the [[object]].)
+
+> A new [[possibility]] cannot be discovered later.
+
+###### 2.01231
+
+> If I am to [[know]] an [[object]], though I need not [[know]] its external properties[[property]], I must [[know]] all its internal properties[[property]].
