@@ -5,4 +5,5 @@
 fact(사실)보다 원자적인 개념으로, 사태라고 부르기도 한다.
 
 2.01 state of affairs(사태)는 combination of things,objects(사물들,실물들)
+
 2.011 things(사물)의 본질적인 점은 state of affairs의 구성 요소가 될 수 있다는 점이다.
