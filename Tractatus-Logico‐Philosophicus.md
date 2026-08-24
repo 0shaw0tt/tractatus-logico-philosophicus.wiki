@@ -58,11 +58,21 @@ things와 state of affairs가 서로 순환적으로 정의되고 있다. 2.011�
 
 > Just as we are quite unable to imagine spatial [[object]]s outside [[space]] or temporal [[object]]s outside [[time]], so too there is _no_ [[object]] that we can imagine excluded from the [[possibility]] of combining[[combine]] with others.
 
+(possible) combination of other things이 갑자기 어디서 튀어나올 수 없고, things 안에 내재되어 있다는 것처럼 들린다. 그렇기 때문에 combination으로부터 things를 떨어뜨려 생각하는 것이 불가능하다는 것.
+
 > If I can imagine [[object]]s [[combine]]d in states of affairs[[state of affairs]], I cannot imagine them excluded from the [[possibility]] of such [[combination]]s.
+
+~왜 그냥 combination으로부터 excluded된 걸 상상할 수 없는 게 아니라, 'possiblility' of such combinations인지?~
 
 ##### 2.0122
 
 > [[thing]]s are [[independent]] in so far as they can [[occur]] in all _[[possible]]_ [[situation]]s, but this form of independence is a form of [[connexion]] with states of affairs[[state of affairs]], a form of dependence. (It is impossible for words to appear in two different roles: by themselves, and in propositions.)
+
+can occur in possible situations = connexion with states of affairs = (possibly?) combined with states of affairs : 다 비슷한 의미로 쓰였던 것 같다.
+
+state of affairs - possibility를 determine하는 것?
+
+- if logic deals with only possibility, I think we can't 'determine' something.
 
 ##### 2.0123
 
@@ -75,3 +85,5 @@ things와 state of affairs가 서로 순환적으로 정의되고 있다. 2.011�
 ###### 2.01231
 
 > If I am to [[know]] an [[object]], though I need not [[know]] its external properties[[property]], I must [[know]] all its internal properties[[property]].
+
+internal property에 위에서 말한 possible occurrences in states of affairs는 포함될 것.
