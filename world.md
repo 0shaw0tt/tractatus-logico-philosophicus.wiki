@@ -4,6 +4,8 @@
 
 [[world]] =is= totality of [[fact]]s
 
+[[world]] =divides-into= [[fact]]s
+
 [[world]] =[[determine]]d-by= the [[fact]]s being all the [[fact]]s
 
 이어서 1.12을 보면,
