@@ -18,6 +18,8 @@
 ## 1.2
 > The [[world]] divides into [[fact]]s.
 
+fact가 world를 구성한다. totality는 '모든'?
+
 ### 1.21
 > Each item can be the [[case]] or not the [[case]] while everything else remains the same.
 
