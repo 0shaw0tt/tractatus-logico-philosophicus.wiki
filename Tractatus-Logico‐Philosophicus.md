@@ -40,6 +40,8 @@ fact가 state of affairs로 구성되어 있다는 것.
 #### 2.011
 > It is [[essential]] to [[thing]]s that they should be possible [[constituent]]s of [[state of affairs]].
 
+things와 state of affairs가 서로 순환적으로 정의되고 있다. 2.011에서 말하는 게 꼭 things의 정의라고 할 수는 없지만...
+
 #### 2.012
 > In [[logic]] nothing is [[accident]]al: if a [[thing]] _can_ [[occur]] in a [[state of affairs]], the [[possibility]] of the [[state of affairs]] must be written into the [[thing]] itself.
 
