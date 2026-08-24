@@ -35,6 +35,8 @@ fact가 state of affairs로 구성되어 있다는 것.
 ### 2.01
 > A [[state of affairs]](a state of [[thing]]s) is a [[combination]] of [[object]]s([[thing]]s).
 
+어떤 한 state를 combination으로 표현할 수 있다는 view가 포함되어 있는 것 같다.
+
 #### 2.011
 > It is [[essential]] to [[thing]]s that they should be possible [[constituent]]s of [[state of affairs]].
 
