@@ -12,4 +12,5 @@
 
 그럼 [[world]]는 [[fact]]들이 모든 [[fact]]들이라는 점에 의해서 [[determine]]되고, 어떤 것이 [[case]]인지 (또는 [[case]]가 아닌지) [[determine]]한다. 이런 관점에서 [[world]]는 [[fact]]와 [[case]] 사이의 매개처럼 느껴지기도 한다.
 
+그런데 world는 all that is the case이기도 하니까, case와 world 중 어떤 것이 선결되고 어떤 것이 그것에 의해 결정되는지를 규명하는 것은 쉽지 않은 것 같다.
 
