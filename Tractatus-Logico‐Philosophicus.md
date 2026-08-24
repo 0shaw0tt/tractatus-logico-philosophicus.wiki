@@ -48,9 +48,13 @@ things와 state of affairs가 서로 순환적으로 정의되고 있다. 2.011�
 ##### 2.0121
 > It would seem to be a sort of [[accident]], if it turned out that a [[situation]] would [[fit]] a [[thing]] that could already [[exist]] entirely on its own.
 
+그래서 이런 일은 안 일어난다?
+
 > If [[thing]]s can [[occur]] in [[states of affairs]], this [[possibility]] must be in them from the [[beginning]].
 
 > (Nothing in the province of [[logic]] can be merely [[possible]]. Logic deals with every [[possibility]] and all possibilities are its [[fact]]s.)
+
+어떤 것도 그냥 가능할 수 없다(=우연적일 수 없다)는 것. 논리는 possibility에 대해서 다룬다.
 
 > Just as we are quite unable to imagine spatial [[object]]s outside [[space]] or temporal [[object]]s outside [[time]], so too there is _no_ [[object]] that we can imagine excluded from the [[possibility]] of combining[[combine]] with others.
 
