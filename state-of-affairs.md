@@ -4,7 +4,7 @@
 
 fact(사실)보다 원자적인 개념으로, 사태라고 부르기도 한다.
 
-a state of [[things]]: time specific?
+a state of [[thing]]s: time specific?
 
 2.01 state of affairs(사태)는 combination of things,objects(사물들,실물들)
 
