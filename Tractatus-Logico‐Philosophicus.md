@@ -1,9 +1,7 @@
 # 1
 > The [[world]] is all that is the [[case]].
 
-_you can write notes, questions, and interpretations about the proposition here_
-
-_to view notes on the words that appear, click 'world'_
+여기서 world는 우리가 통상적으로 말하는 세계가 아니라는 것을 강조.
 
 ## 1.1
 > The [[world]] is the [[totality]] of [[fact]]s, not of [[thing]]s.
