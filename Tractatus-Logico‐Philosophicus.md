@@ -25,8 +25,12 @@ fact가 world를 구성한다. totality는 '모든'?
 
 옮긴이: 여기서 Each item이 개개의 사실을 나타낸다는 점에서 원자주의적 관점을 드러낸다.
 
+case들끼리 independent하다는 의미.
+
 # 2
 > What is the [[case]]--a [[fact]]--is the [[exist]]ence of [[state of affairs]].
+
+fact가 state of affairs로 구성되어 있다는 것.
 
 ### 2.01
 > A [[state of affairs]](a state of [[thing]]s) is a [[combination]] of [[object]]s([[thing]]s).
