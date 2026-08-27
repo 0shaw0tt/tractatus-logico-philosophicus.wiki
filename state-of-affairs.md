@@ -16,4 +16,4 @@ state of affairs(사태)는 combination of things,objects(사물들,실물들). 
 
 [[thing]](사물)의 본질적인 점은 state of affairs의 구성 요소가 될 수 있다는 점이다.
 
-위 두 문장에 의해, state of affairs는 [[thing]]과 순환적으로 정의되고 있는 것처럼 보이기도 한다.
+위 두 문장에 의해, state of affairs는 [[thing]]과 순환적으로 정의되고 있는 것처럼 보이기도 한다. 2.011에서 제시하는 것이 꼭 [[thing]]의 정의라고 할 수는 없지만.
