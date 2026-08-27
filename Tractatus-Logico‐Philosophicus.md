@@ -63,3 +63,21 @@
 ##### 2.0124
 
 > If all [[object]]s are given, then at the same time all _[[possible]]_ states of affairs[[state of affairs]] are also given.
+
+#### 2.013
+
+> Each [[thing]] is, as it were, in a [[space]] of [[possible]] states of affairs[[state of affairs]]. This [[space]] I can imagine empty, but I cannot imagine the [[thing]] without the [[space]].
+
+##### 2.0131
+
+> A spatial[[space]] [[object]] must be situated in infinite [[space]]. (A spatial[[space]] point is an argument place.)
+
+> A speck in the visual field, thought it need not be red, must have some colour: it is, so to speak, surrounded by colour-space. Notes must have _some_ pitch, [[object]]s of the sense of touch _some_ degree of hardness, and so on.
+
+#### 2.014
+
+> [[object]]s contain the [[possibility]] of all [[situation]]s.
+
+##### 2.0141
+
+> The [[possibility]] of its [[occur]]ring in states of affairs[[state of affairs]] is the [[form]] of an [[object]].
