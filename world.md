@@ -27,3 +27,8 @@
 
 그런데 world는 all that is the case이기도 하니까, case와 world 중 어떤 것이 선결되고 어떤 것이 그것에 의해 결정되는지를 규명하는 것은 쉽지 않은 것 같다.
 
+## 1.2
+> The [[world]] divides into [[fact]]s.
+
+이는 fact가 world를 구성한다는 의미처럼 읽히기도 한다.
+
