@@ -46,7 +46,7 @@
 
 ##### 2.0122
 
-> [[thing]]s are [[independent]] in so far as they can [[occur]] in all _[[possible]]_ [[situation]]s, but this form of independence is a form of [[connexion]] with states of affairs[[state of affairs]], a form of dependence. (It is impossible for words to appear in two different roles: by themselves, and in propositions.)
+> [[thing]]s are [[independent]] in so far as they can [[occur]] in all _[[possible]]_ [[situation]]s, but this form of independence is a form of [[connexion]] with states of affairs[[state of affairs]], a [[form]] of dependence. (It is impossible for words to appear in two different roles: by themselves, and in propositions.)
 
 ##### 2.0123
 
@@ -81,3 +81,11 @@
 ##### 2.0141
 
 > The [[possibility]] of its [[occur]]ring in states of affairs[[state of affairs]] is the [[form]] of an [[object]].
+
+### 2.02
+
+> [[object]]s are [[simple]].
+
+##### 2.0201
+
+> Every [[statement]] about [[complex]]es can be resolved into a [[statement]] about their [[constituent]]s and into the [[proposition]]s that describe the [[complex]]es completely.
